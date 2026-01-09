@@ -4,7 +4,7 @@
 
 An automated code review tool that analyzes git diffs using a local LLM. It can review diffs you paste directly, fetch and review GitHub pull requests, or run as a GitHub webhook listener that fires on every new PR.
 
-Everything runs locally — your code never leaves the machine.
+Everything runs locally - your code never leaves the machine.
 
 ## What it does
 
@@ -58,7 +58,7 @@ curl -X POST "http://localhost:8000/review/pr?owner=myorg&repo=myrepo&pr_number=
 
 ### Webhook mode
 
-Point your GitHub repository webhook at `POST /webhook/github` (requires a public URL — use ngrok or similar for local dev). Set `GITHUB_WEBHOOK_SECRET` to match whatever you configured in GitHub.
+Point your GitHub repository webhook at `POST /webhook/github` (requires a public URL - use ngrok or similar for local dev). Set `GITHUB_WEBHOOK_SECRET` to match whatever you configured in GitHub.
 
 ```bash
 export GITHUB_TOKEN=ghp_...
